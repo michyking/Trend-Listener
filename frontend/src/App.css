@@ -1,0 +1,204 @@
+/* App.css */
+:root {
+  --bg-color: #0f1419;
+  --card-bg: #161d22;
+  --text-main: #e7e9ea;
+  --text-muted: #71767b;
+  --accent-color: #E30B5D; /* Raspberry */
+  --accent-hover: #c2094f;
+  --border-color: #2f3336;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem 1rem;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.5px;
+}
+
+.dashboard-header p {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.scrape-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 4px 14px rgba(227, 11, 93, 0.3);
+}
+
+.scrape-btn:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.scrape-btn.loading {
+  background-color: #3b4248;
+  color: var(--text-muted);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.trends-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.trends-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.trend-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s ease;
+}
+
+.trend-item:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.trend-item:last-child {
+  border-bottom: none;
+}
+
+.trend-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.trend-rank {
+  color: var(--accent-color);
+  font-weight: 800;
+  font-size: 1.1rem;
+  min-width: 30px;
+}
+
+.trend-keyword {
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.trend-time {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.empty-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* Add these to the bottom of App.css */
+
+.trend-wrapper {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.trend-item {
+  cursor: pointer; /* Makes it obvious you can click it */
+}
+
+.tweets-panel {
+  background-color: #0c1014;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.loading-text {
+  color: var(--accent-color);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.tweet-card {
+  background-color: var(--card-bg);
+  border: 1px solid #2f3336;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tweet-card:last-child {
+  margin-bottom: 0;
+}
+
+.tweet-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.tweet-author {
+  font-weight: bold;
+  color: var(--text-main);
+}
+
+.tweet-views {
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.tweet-text {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #e7e9ea;
+  margin-bottom: 12px;
+}
+
+.reply-btn {
+  display: inline-block;
+  background-color: #1DA1F2;
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+.reply-btn:hover {
+  opacity: 0.8;
+}
